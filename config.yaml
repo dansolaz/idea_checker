@@ -1,0 +1,18 @@
+# Path to the Excel file containing your raw idea descriptions.
+excel_path: "my_ideas.xlsx"
+
+# Max number of not-yet-scored ideas to process in this run.
+max_ideas: 14
+
+# Where working copies, per-idea artifacts, and PDF reports are written.
+output_dir: "output"
+
+# Which LLM provider powers the agents: "anthropic" or "openai"
+provider: "openai"
+
+# Model name for the selected provider, e.g. "claude-sonnet-5" (anthropic)
+# or "gpt-4o" (openai).
+model: "gpt-4o"
+
+# Max number of evaluator agents run concurrently per idea.
+max_concurrent_evaluators: 5
